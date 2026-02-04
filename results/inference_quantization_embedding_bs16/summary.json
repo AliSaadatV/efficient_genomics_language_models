@@ -1,0 +1,645 @@
+{
+  "system_info": {
+    "timestamp": "2026-02-04T13:50:40.042413",
+    "pytorch_version": "2.5.1",
+    "cuda_available": true,
+    "cuda_version": "12.1",
+    "gpu_name": "NVIDIA H100",
+    "gpu_count": 1,
+    "gpu_memory_gb": 93.11541748046875
+  },
+  "models": [
+    "genalm-110m",
+    "genalm-336m",
+    "nt-500m",
+    "nt-2.5b"
+  ],
+  "multi_model": true,
+  "inference": {
+    "genalm-110m": {
+      "model_name": "AIRI-Institute/gena-lm-bert-base-t2t-multi",
+      "model_alias": "genalm-110m",
+      "benchmarks": {
+        "quantization": {
+          "model_name": "AIRI-Institute/gena-lm-bert-base-t2t-multi",
+          "device": "cuda",
+          "seed": 42,
+          "quant_strategy": "conservative",
+          "benchmarks": {
+            "accuracy": {
+              "none": {
+                "embedding_cosine_similarity": 1.0,
+                "embedding_similarity_stats": {
+                  "mean": 1.0,
+                  "std": 0.0,
+                  "min": 1.0,
+                  "max": 1.0,
+                  "median": 1.0,
+                  "num_tokens": 18380
+                },
+                "log_prob_mse": 0.0,
+                "log_prob_correlation": 1.0,
+                "num_sequences": 100
+              },
+              "4bit": {
+                "embedding_cosine_similarity": 0.9981867074966431,
+                "embedding_similarity_stats": {
+                  "mean": 0.9981867074966431,
+                  "std": 0.0023872312158346176,
+                  "min": 0.9362310767173767,
+                  "max": 0.9999884366989136,
+                  "median": 0.9984692335128784,
+                  "num_tokens": 18380
+                },
+                "log_prob_mse": 0.8649485111236572,
+                "log_prob_correlation": 0.9814853668212891,
+                "quant_strategy": "n/a",
+                "num_sequences": 100
+              },
+              "8bit": {
+                "embedding_cosine_similarity": 0.9997958540916443,
+                "embedding_similarity_stats": {
+                  "mean": 0.9997958540916443,
+                  "std": 0.0006274648476392031,
+                  "min": 0.9668031334877014,
+                  "max": 0.9999996423721313,
+                  "median": 0.999837338924408,
+                  "num_tokens": 18380
+                },
+                "log_prob_mse": 0.07757342606782913,
+                "log_prob_correlation": 0.9974210858345032,
+                "quant_strategy": "n/a",
+                "num_sequences": 100
+              }
+            },
+            "speed": {
+              "none": {
+                "throughput_seq_per_sec": 7008.724483153084,
+                "latency_ms_per_seq": 0.1426793138186137,
+                "speed_change_vs_fp_percent": 0.0
+              },
+              "4bit": {
+                "throughput_seq_per_sec": 3324.206257090791,
+                "latency_ms_per_seq": 0.3008236922323704,
+                "speed_change_vs_fp_percent": -52.570453224674374
+              },
+              "8bit": {
+                "throughput_seq_per_sec": 1240.386578291606,
+                "latency_ms_per_seq": 0.8062002745767434,
+                "speed_change_vs_fp_percent": -82.30224941395356
+              }
+            },
+            "memory": {
+              "none": {
+                "model_memory_gb": 0.291074275970459,
+                "peak_memory_gb": 0.3432307243347168,
+                "memory_reduction_vs_fp": 1.0
+              },
+              "4bit": {
+                "model_memory_gb": 0.17307519912719727,
+                "peak_memory_gb": 0.22520875930786133,
+                "memory_reduction_vs_fp": 1.524055837746164
+              },
+              "8bit": {
+                "model_memory_gb": 0.21111631393432617,
+                "peak_memory_gb": 0.29929018020629883,
+                "memory_reduction_vs_fp": 1.14681585643114
+              }
+            }
+          },
+          "summary": [
+            {
+              "quantization": null,
+              "model_memory_gb": 0.291074275970459,
+              "peak_memory_gb": 0.3432307243347168,
+              "memory_reduction_vs_fp": 1.0,
+              "throughput_seq_per_sec": 7008.724483153084,
+              "latency_ms_per_seq": 0.1426793138186137,
+              "speed_change_vs_fp_percent": 0.0,
+              "embedding_cosine_similarity": 1.0,
+              "log_prob_mse": 0.0,
+              "log_prob_correlation": 1.0,
+              "embedding_similarity_std": 0.0,
+              "embedding_similarity_min": 1.0,
+              "embedding_similarity_max": 1.0,
+              "embedding_similarity_median": 1.0,
+              "num_tokens_evaluated": 18380,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            },
+            {
+              "quantization": "4bit",
+              "model_memory_gb": 0.17307519912719727,
+              "peak_memory_gb": 0.22520875930786133,
+              "memory_reduction_vs_fp": 1.524055837746164,
+              "throughput_seq_per_sec": 3324.206257090791,
+              "latency_ms_per_seq": 0.3008236922323704,
+              "speed_change_vs_fp_percent": -52.570453224674374,
+              "embedding_cosine_similarity": 0.9981867074966431,
+              "log_prob_mse": 0.8649485111236572,
+              "log_prob_correlation": 0.9814853668212891,
+              "embedding_similarity_std": 0.0023872312158346176,
+              "embedding_similarity_min": 0.9362310767173767,
+              "embedding_similarity_max": 0.9999884366989136,
+              "embedding_similarity_median": 0.9984692335128784,
+              "num_tokens_evaluated": 18380,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            },
+            {
+              "quantization": "8bit",
+              "model_memory_gb": 0.21111631393432617,
+              "peak_memory_gb": 0.29929018020629883,
+              "memory_reduction_vs_fp": 1.14681585643114,
+              "throughput_seq_per_sec": 1240.386578291606,
+              "latency_ms_per_seq": 0.8062002745767434,
+              "speed_change_vs_fp_percent": -82.30224941395356,
+              "embedding_cosine_similarity": 0.9997958540916443,
+              "log_prob_mse": 0.07757342606782913,
+              "log_prob_correlation": 0.9974210858345032,
+              "embedding_similarity_std": 0.0006274648476392031,
+              "embedding_similarity_min": 0.9668031334877014,
+              "embedding_similarity_max": 0.9999996423721313,
+              "embedding_similarity_median": 0.999837338924408,
+              "num_tokens_evaluated": 18380,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            }
+          ]
+        }
+      }
+    },
+    "genalm-336m": {
+      "model_name": "AIRI-Institute/gena-lm-bert-large-t2t",
+      "model_alias": "genalm-336m",
+      "benchmarks": {
+        "quantization": {
+          "model_name": "AIRI-Institute/gena-lm-bert-large-t2t",
+          "device": "cuda",
+          "seed": 42,
+          "quant_strategy": "conservative",
+          "benchmarks": {
+            "accuracy": {
+              "none": {
+                "embedding_cosine_similarity": 1.0,
+                "embedding_similarity_stats": {
+                  "mean": 1.0,
+                  "std": 0.0,
+                  "min": 1.0,
+                  "max": 1.0,
+                  "median": 1.0,
+                  "num_tokens": 18380
+                },
+                "log_prob_mse": 0.0,
+                "log_prob_correlation": 1.0,
+                "num_sequences": 100
+              },
+              "4bit": {
+                "embedding_cosine_similarity": 0.9834602475166321,
+                "embedding_similarity_stats": {
+                  "mean": 0.9834602475166321,
+                  "std": 0.013923650607466698,
+                  "min": 0.5194647908210754,
+                  "max": 0.9999220371246338,
+                  "median": 0.9855284690856934,
+                  "num_tokens": 18380
+                },
+                "log_prob_mse": 0.2944794297218323,
+                "log_prob_correlation": 0.9897544384002686,
+                "quant_strategy": "n/a",
+                "num_sequences": 100
+              },
+              "8bit": {
+                "embedding_cosine_similarity": 0.9953575134277344,
+                "embedding_similarity_stats": {
+                  "mean": 0.9953575134277344,
+                  "std": 0.010877888649702072,
+                  "min": 0.5559253692626953,
+                  "max": 0.999994158744812,
+                  "median": 0.9967445135116577,
+                  "num_tokens": 18380
+                },
+                "log_prob_mse": 0.09191218763589859,
+                "log_prob_correlation": 0.9967276453971863,
+                "quant_strategy": "n/a",
+                "num_sequences": 100
+              }
+            },
+            "speed": {
+              "none": {
+                "throughput_seq_per_sec": 2928.8624932482217,
+                "latency_ms_per_seq": 0.3414294806619485,
+                "speed_change_vs_fp_percent": 0.0
+              },
+              "4bit": {
+                "throughput_seq_per_sec": 1754.4049021428111,
+                "latency_ms_per_seq": 0.5699938473602136,
+                "speed_change_vs_fp_percent": -40.099444539060336
+              },
+              "8bit": {
+                "throughput_seq_per_sec": 548.7727446760819,
+                "latency_ms_per_seq": 1.8222479335963726,
+                "speed_change_vs_fp_percent": -81.26328067838134
+              }
+            },
+            "memory": {
+              "none": {
+                "model_memory_gb": 0.7213854789733887,
+                "peak_memory_gb": 0.7909197807312012,
+                "memory_reduction_vs_fp": 1.0
+              },
+              "4bit": {
+                "model_memory_gb": 0.3101534843444824,
+                "peak_memory_gb": 0.3800654411315918,
+                "memory_reduction_vs_fp": 2.0810094660970697
+              },
+              "8bit": {
+                "model_memory_gb": 0.4472537040710449,
+                "peak_memory_gb": 0.5654616355895996,
+                "memory_reduction_vs_fp": 1.3987151929529564
+              }
+            }
+          },
+          "summary": [
+            {
+              "quantization": null,
+              "model_memory_gb": 0.7213854789733887,
+              "peak_memory_gb": 0.7909197807312012,
+              "memory_reduction_vs_fp": 1.0,
+              "throughput_seq_per_sec": 2928.8624932482217,
+              "latency_ms_per_seq": 0.3414294806619485,
+              "speed_change_vs_fp_percent": 0.0,
+              "embedding_cosine_similarity": 1.0,
+              "log_prob_mse": 0.0,
+              "log_prob_correlation": 1.0,
+              "embedding_similarity_std": 0.0,
+              "embedding_similarity_min": 1.0,
+              "embedding_similarity_max": 1.0,
+              "embedding_similarity_median": 1.0,
+              "num_tokens_evaluated": 18380,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            },
+            {
+              "quantization": "4bit",
+              "model_memory_gb": 0.3101534843444824,
+              "peak_memory_gb": 0.3800654411315918,
+              "memory_reduction_vs_fp": 2.0810094660970697,
+              "throughput_seq_per_sec": 1754.4049021428111,
+              "latency_ms_per_seq": 0.5699938473602136,
+              "speed_change_vs_fp_percent": -40.099444539060336,
+              "embedding_cosine_similarity": 0.9834602475166321,
+              "log_prob_mse": 0.2944794297218323,
+              "log_prob_correlation": 0.9897544384002686,
+              "embedding_similarity_std": 0.013923650607466698,
+              "embedding_similarity_min": 0.5194647908210754,
+              "embedding_similarity_max": 0.9999220371246338,
+              "embedding_similarity_median": 0.9855284690856934,
+              "num_tokens_evaluated": 18380,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            },
+            {
+              "quantization": "8bit",
+              "model_memory_gb": 0.4472537040710449,
+              "peak_memory_gb": 0.5654616355895996,
+              "memory_reduction_vs_fp": 1.3987151929529564,
+              "throughput_seq_per_sec": 548.7727446760819,
+              "latency_ms_per_seq": 1.8222479335963726,
+              "speed_change_vs_fp_percent": -81.26328067838134,
+              "embedding_cosine_similarity": 0.9953575134277344,
+              "log_prob_mse": 0.09191218763589859,
+              "log_prob_correlation": 0.9967276453971863,
+              "embedding_similarity_std": 0.010877888649702072,
+              "embedding_similarity_min": 0.5559253692626953,
+              "embedding_similarity_max": 0.999994158744812,
+              "embedding_similarity_median": 0.9967445135116577,
+              "num_tokens_evaluated": 18380,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            }
+          ]
+        }
+      }
+    },
+    "nt-500m": {
+      "model_name": "InstaDeepAI/nucleotide-transformer-500m-human-ref",
+      "model_alias": "nt-500m",
+      "benchmarks": {
+        "quantization": {
+          "model_name": "InstaDeepAI/nucleotide-transformer-500m-human-ref",
+          "device": "cuda",
+          "seed": 42,
+          "quant_strategy": "conservative",
+          "benchmarks": {
+            "accuracy": {
+              "none": {
+                "embedding_cosine_similarity": 1.0,
+                "embedding_similarity_stats": {
+                  "mean": 1.0,
+                  "std": 0.0,
+                  "min": 1.0,
+                  "max": 1.0,
+                  "median": 1.0,
+                  "num_tokens": 17500
+                },
+                "log_prob_mse": 0.0,
+                "log_prob_correlation": 1.0,
+                "num_sequences": 100
+              },
+              "4bit": {
+                "embedding_cosine_similarity": 0.9876194000244141,
+                "embedding_similarity_stats": {
+                  "mean": 0.9876194000244141,
+                  "std": 0.0017296639271080494,
+                  "min": 0.9689428806304932,
+                  "max": 0.9936987161636353,
+                  "median": 0.9877652525901794,
+                  "num_tokens": 17500
+                },
+                "log_prob_mse": 0.12089990079402924,
+                "log_prob_correlation": 0.9872720837593079,
+                "quant_strategy": "conservative",
+                "num_sequences": 100
+              },
+              "8bit": {
+                "embedding_cosine_similarity": 0.9890781044960022,
+                "embedding_similarity_stats": {
+                  "mean": 0.9890781044960022,
+                  "std": 0.0018145961221307516,
+                  "min": 0.9673398733139038,
+                  "max": 0.9944952130317688,
+                  "median": 0.9892903566360474,
+                  "num_tokens": 17500
+                },
+                "log_prob_mse": 0.11841543018817902,
+                "log_prob_correlation": 0.9877663850784302,
+                "quant_strategy": "conservative",
+                "num_sequences": 100
+              }
+            },
+            "speed": {
+              "none": {
+                "throughput_seq_per_sec": 1427.8774113193276,
+                "latency_ms_per_seq": 0.7003402337431908,
+                "speed_change_vs_fp_percent": 0.0
+              },
+              "4bit": {
+                "throughput_seq_per_sec": 1342.4974992160005,
+                "latency_ms_per_seq": 0.7448803447186947,
+                "speed_change_vs_fp_percent": -5.979498759941714
+              },
+              "8bit": {
+                "throughput_seq_per_sec": 604.6559249298538,
+                "latency_ms_per_seq": 1.6538331285119057,
+                "speed_change_vs_fp_percent": -57.653512820042096
+              }
+            },
+            "memory": {
+              "none": {
+                "model_memory_gb": 1.2407622337341309,
+                "peak_memory_gb": 1.3562145233154297,
+                "memory_reduction_vs_fp": 1.0
+              },
+              "4bit": {
+                "model_memory_gb": 1.0303268432617188,
+                "peak_memory_gb": 1.1464061737060547,
+                "memory_reduction_vs_fp": 1.1830139739487926
+              },
+              "8bit": {
+                "model_memory_gb": 1.1016783714294434,
+                "peak_memory_gb": 1.2170915603637695,
+                "memory_reduction_vs_fp": 1.1143077213599923
+              }
+            }
+          },
+          "summary": [
+            {
+              "quantization": null,
+              "model_memory_gb": 1.2407622337341309,
+              "peak_memory_gb": 1.3562145233154297,
+              "memory_reduction_vs_fp": 1.0,
+              "throughput_seq_per_sec": 1427.8774113193276,
+              "latency_ms_per_seq": 0.7003402337431908,
+              "speed_change_vs_fp_percent": 0.0,
+              "embedding_cosine_similarity": 1.0,
+              "log_prob_mse": 0.0,
+              "log_prob_correlation": 1.0,
+              "embedding_similarity_std": 0.0,
+              "embedding_similarity_min": 1.0,
+              "embedding_similarity_max": 1.0,
+              "embedding_similarity_median": 1.0,
+              "num_tokens_evaluated": 17500,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            },
+            {
+              "quantization": "4bit",
+              "model_memory_gb": 1.0303268432617188,
+              "peak_memory_gb": 1.1464061737060547,
+              "memory_reduction_vs_fp": 1.1830139739487926,
+              "throughput_seq_per_sec": 1342.4974992160005,
+              "latency_ms_per_seq": 0.7448803447186947,
+              "speed_change_vs_fp_percent": -5.979498759941714,
+              "embedding_cosine_similarity": 0.9876194000244141,
+              "log_prob_mse": 0.12089990079402924,
+              "log_prob_correlation": 0.9872720837593079,
+              "embedding_similarity_std": 0.0017296639271080494,
+              "embedding_similarity_min": 0.9689428806304932,
+              "embedding_similarity_max": 0.9936987161636353,
+              "embedding_similarity_median": 0.9877652525901794,
+              "num_tokens_evaluated": 17500,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            },
+            {
+              "quantization": "8bit",
+              "model_memory_gb": 1.1016783714294434,
+              "peak_memory_gb": 1.2170915603637695,
+              "memory_reduction_vs_fp": 1.1143077213599923,
+              "throughput_seq_per_sec": 604.6559249298538,
+              "latency_ms_per_seq": 1.6538331285119057,
+              "speed_change_vs_fp_percent": -57.653512820042096,
+              "embedding_cosine_similarity": 0.9890781044960022,
+              "log_prob_mse": 0.11841543018817902,
+              "log_prob_correlation": 0.9877663850784302,
+              "embedding_similarity_std": 0.0018145961221307516,
+              "embedding_similarity_min": 0.9673398733139038,
+              "embedding_similarity_max": 0.9944952130317688,
+              "embedding_similarity_median": 0.9892903566360474,
+              "num_tokens_evaluated": 17500,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            }
+          ]
+        }
+      }
+    },
+    "nt-2.5b": {
+      "model_name": "InstaDeepAI/nucleotide-transformer-2.5b-multi-species",
+      "model_alias": "nt-2.5b",
+      "benchmarks": {
+        "quantization": {
+          "model_name": "InstaDeepAI/nucleotide-transformer-2.5b-multi-species",
+          "device": "cuda",
+          "seed": 42,
+          "quant_strategy": "conservative",
+          "benchmarks": {
+            "accuracy": {
+              "none": {
+                "embedding_cosine_similarity": 1.0,
+                "embedding_similarity_stats": {
+                  "mean": 1.0,
+                  "std": 0.0,
+                  "min": 1.0,
+                  "max": 1.0,
+                  "median": 1.0,
+                  "num_tokens": 17500
+                },
+                "log_prob_mse": 0.0,
+                "log_prob_correlation": 1.0,
+                "num_sequences": 100
+              },
+              "4bit": {
+                "embedding_cosine_similarity": 0.9091413021087646,
+                "embedding_similarity_stats": {
+                  "mean": 0.9091413021087646,
+                  "std": 0.030973274260759354,
+                  "min": 0.5152698755264282,
+                  "max": 0.9913692474365234,
+                  "median": 0.9166703224182129,
+                  "num_tokens": 17500
+                },
+                "log_prob_mse": 9.551952362060547,
+                "log_prob_correlation": 0.48366180062294006,
+                "quant_strategy": "conservative",
+                "num_sequences": 100
+              },
+              "8bit": {
+                "embedding_cosine_similarity": 0.9091447591781616,
+                "embedding_similarity_stats": {
+                  "mean": 0.9091447591781616,
+                  "std": 0.031031275168061256,
+                  "min": 0.5162678360939026,
+                  "max": 0.9913267493247986,
+                  "median": 0.9166821837425232,
+                  "num_tokens": 17500
+                },
+                "log_prob_mse": 9.542708396911621,
+                "log_prob_correlation": 0.4808371365070343,
+                "quant_strategy": "conservative",
+                "num_sequences": 100
+              }
+            },
+            "speed": {
+              "none": {
+                "throughput_seq_per_sec": 386.7843160185674,
+                "latency_ms_per_seq": 2.585420242200295,
+                "speed_change_vs_fp_percent": 0.0
+              },
+              "4bit": {
+                "throughput_seq_per_sec": 367.83555588624307,
+                "latency_ms_per_seq": 2.7186061379810176,
+                "speed_change_vs_fp_percent": -4.899050801070926
+              },
+              "8bit": {
+                "throughput_seq_per_sec": 215.90468002522587,
+                "latency_ms_per_seq": 4.631673569480578,
+                "speed_change_vs_fp_percent": -44.179566987700326
+              }
+            },
+            "memory": {
+              "none": {
+                "model_memory_gb": 6.376664638519287,
+                "peak_memory_gb": 6.605283737182617,
+                "memory_reduction_vs_fp": 1.0
+              },
+              "4bit": {
+                "model_memory_gb": 5.231178283691406,
+                "peak_memory_gb": 5.459775924682617,
+                "memory_reduction_vs_fp": 1.2098085760848492
+              },
+              "8bit": {
+                "model_memory_gb": 5.610939025878906,
+                "peak_memory_gb": 5.839500427246094,
+                "memory_reduction_vs_fp": 1.1311384971158682
+              }
+            }
+          },
+          "summary": [
+            {
+              "quantization": null,
+              "model_memory_gb": 6.376664638519287,
+              "peak_memory_gb": 6.605283737182617,
+              "memory_reduction_vs_fp": 1.0,
+              "throughput_seq_per_sec": 386.7843160185674,
+              "latency_ms_per_seq": 2.585420242200295,
+              "speed_change_vs_fp_percent": 0.0,
+              "embedding_cosine_similarity": 1.0,
+              "log_prob_mse": 0.0,
+              "log_prob_correlation": 1.0,
+              "embedding_similarity_std": 0.0,
+              "embedding_similarity_min": 1.0,
+              "embedding_similarity_max": 1.0,
+              "embedding_similarity_median": 1.0,
+              "num_tokens_evaluated": 17500,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            },
+            {
+              "quantization": "4bit",
+              "model_memory_gb": 5.231178283691406,
+              "peak_memory_gb": 5.459775924682617,
+              "memory_reduction_vs_fp": 1.2098085760848492,
+              "throughput_seq_per_sec": 367.83555588624307,
+              "latency_ms_per_seq": 2.7186061379810176,
+              "speed_change_vs_fp_percent": -4.899050801070926,
+              "embedding_cosine_similarity": 0.9091413021087646,
+              "log_prob_mse": 9.551952362060547,
+              "log_prob_correlation": 0.48366180062294006,
+              "embedding_similarity_std": 0.030973274260759354,
+              "embedding_similarity_min": 0.5152698755264282,
+              "embedding_similarity_max": 0.9913692474365234,
+              "embedding_similarity_median": 0.9166703224182129,
+              "num_tokens_evaluated": 17500,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            },
+            {
+              "quantization": "8bit",
+              "model_memory_gb": 5.610939025878906,
+              "peak_memory_gb": 5.839500427246094,
+              "memory_reduction_vs_fp": 1.1311384971158682,
+              "throughput_seq_per_sec": 215.90468002522587,
+              "latency_ms_per_seq": 4.631673569480578,
+              "speed_change_vs_fp_percent": -44.179566987700326,
+              "embedding_cosine_similarity": 0.9091447591781616,
+              "log_prob_mse": 9.542708396911621,
+              "log_prob_correlation": 0.4808371365070343,
+              "embedding_similarity_std": 0.031031275168061256,
+              "embedding_similarity_min": 0.5162678360939026,
+              "embedding_similarity_max": 0.9913267493247986,
+              "embedding_similarity_median": 0.9166821837425232,
+              "num_tokens_evaluated": 17500,
+              "num_sequences": 100,
+              "seq_length": 1024,
+              "device": "cuda"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "total_time_seconds": 348.62626552581787
+}

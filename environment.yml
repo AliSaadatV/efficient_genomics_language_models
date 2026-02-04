@@ -1,0 +1,31 @@
+name: efficient_glm
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - scipy
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.1
+  - cuda-toolkit=12.1
+  - pip
+  - pip:
+    - transformers>=4.30.0
+    - safetensors>=0.3.0
+    - bitsandbytes>=0.40.0
+    - einops>=0.6.0
+    - accelerate>=0.20.0
+    - tqdm>=4.65.0
+    - deepspeed>=0.12.0
+# Note: flash-attn must be installed separately after env creation
+# See README.md for installation instructions
+# Note: DeepSpeed is required for training with ZeRO-offload (default for training benchmarks)
