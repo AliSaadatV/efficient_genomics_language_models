@@ -5076,7 +5076,7 @@ def _plot_memory_scaling(
     ]
     
     # Add legend to first panel
-    ax1.legend(handles=model_handles + variant_handles, loc='upper left', fontsize=8)
+    ax1.legend(handles=model_handles + variant_handles, loc='upper right', fontsize=8)
     
     plt.tight_layout()
     
